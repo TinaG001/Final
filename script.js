@@ -2,7 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // BURGER MENU
     const menuBtn = document.getElementById('btn_menu');
-    // I CHANGED THIS LINE: It now selects the 'ul' inside '#nav1' to match your CSS
     const myNav = document.querySelector('#nav1 ul'); 
     
     menuBtn.addEventListener('click', () => {
@@ -217,4 +216,5 @@ document.addEventListener('DOMContentLoaded', () => {
         document.cookie = "cookiesAccepted=true; path=/;";
         pop.style.display = 'none';
     });
+
 });
